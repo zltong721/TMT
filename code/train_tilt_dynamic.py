@@ -26,7 +26,7 @@ def get_args():
     parser.add_argument('--val-period', '-vp', dest='val_period', type=int, default=5, help='number of frames used for reconstruction')
     parser.add_argument('--learning-rate', '-l', metavar='LR', type=float, default=0.0001, help='Learning rate', dest='lr')
     parser.add_argument('--train_path', type=str, default='/home/zhan3275/data/data_TMT/turb_syn_videos/train', help='path of training imgs')
-    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/data_TMT/turb_syn_videos/test', help='path of validation imgs')
+    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/data_TMT/turb_syn_videos/test_small', help='path of validation imgs')
     parser.add_argument('--load', '-f', type=str, default=False, help='continue with a .pth checkpoint')
     parser.add_argument('--log_path', type=str, default='/home/zhan3275/data/TMT_results/TMT_tilt/', help='path to save logging files')
     parser.add_argument('--run_name', type=str, default='dynamic-tilt', help='name of this experiment')

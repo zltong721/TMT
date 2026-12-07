@@ -14,7 +14,6 @@ from utils.scheduler import GradualWarmupScheduler
 from model.UNet3d_TMT import DetiltUNet3DS
 from model.TMT_MS import TMT_MS
 import utils.losses as losses
-from utils import utils_image as util
 from torchmetrics.functional import structural_similarity_index_measure as tmf_ssim
 from torchmetrics.functional import peak_signal_noise_ratio as tmf_psnr
 from utils.general import create_log_folder, get_cuda_info, find_latest_checkpoint
@@ -65,7 +64,7 @@ def get_args():
     parser.add_argument('--num_frames', type=int, default=12, help='number of frames for the model')
     parser.add_argument('--num_workers', type=int, default=8, help='number of workers in dataloader')
     parser.add_argument('--train_path', type=str, default='/home/zhan3275/data/syn_video/train', help='path of training imgs')
-    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/syn_video/test', help='path of validation imgs')
+    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/syn_video/test_small', help='path of validation imgs')
     parser.add_argument('--march', type=str, default='normal', help='model architecture')
     parser.add_argument('--path_tilt', type=str, default=False, help='Load tilt removal model from a .pth file')
     parser.add_argument('--load', '-f', type=str, default=False, help='Load model from a .pth file')

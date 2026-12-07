@@ -2,7 +2,7 @@ import argparse
 from PIL import Image
 import time
 import logging
-import os, glob
+import os
 import numpy as np
 from datetime import datetime
 from collections import OrderedDict
@@ -10,7 +10,7 @@ from collections import OrderedDict
 import torch
 import torch.optim as optim
 from torch.utils.data import DataLoader
-from utils.scheduler import GradualWarmupScheduler, CosineDecayWithWarmUpScheduler
+from utils.scheduler import GradualWarmupScheduler
 from model.TMT_MS import TMT_MS
 import utils.losses as losses
 from utils import utils_image as util
@@ -28,7 +28,7 @@ def get_args():
     parser.add_argument('--num_frames', type=int, default=12, help='number of frames for the model')
     parser.add_argument('--num_workers', type=int, default=4, help='number of workers in dataloader')
     parser.add_argument('--train_path', type=str, default='/home/zhan3275/data/syn_video/train', help='path of training imgs')
-    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/syn_video/test', help='path of validation imgs')
+    parser.add_argument('--val_path', type=str, default='/home/zhan3275/data/syn_video/test_small', help='path of validation imgs')
     parser.add_argument('--march', type=str, default='normal', help='model architecture')
     parser.add_argument('--load', '-f', type=str, default=False, help='Load model from a .pth file')
     parser.add_argument('--log_path', type=str, default='/home/zhan3275/data/train_log', help='path to save logging files and images')

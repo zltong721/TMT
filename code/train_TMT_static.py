@@ -10,15 +10,13 @@ from collections import OrderedDict
 import torch
 import torch.optim as optim
 from torch.utils.data import DataLoader
-from utils.scheduler import GradualWarmupScheduler, CosineDecayWithWarmUpScheduler
+from utils.scheduler import GradualWarmupScheduler
 from model.TMT import TMT_MS
 import utils.losses as losses
-from utils import utils_image as util
 from torchmetrics.functional import structural_similarity_index_measure as tmf_ssim
 from torchmetrics.functional import peak_signal_noise_ratio as tmf_psnr
 from utils.general import create_log_folder, get_cuda_info, find_latest_checkpoint
 from data.dataset_video_train import DataLoaderTurbImage
-import torchvision.transforms.functional as TF
 
 
 def get_args():

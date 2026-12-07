@@ -1015,7 +1015,7 @@ def imresize_np(img, scale, antialiasing=True):
 
 
 if __name__ == '__main__':
-    img = imread_uint('test.bmp', 3)
+    img = imread_uint('test_small.bmp', 3)
 #    img = uint2single(img)
 #    img_bicubic = imresize_np(img, 1/4)
 #    imshow(single2uint(img_bicubic))

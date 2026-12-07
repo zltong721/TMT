@@ -17,7 +17,7 @@ def get_args():
     parser.add_argument('--batch-size', '-b', dest='batch_size', metavar='B', type=int, default=1, help='Batch size')
     parser.add_argument('--patch-size', '-ps', dest='patch_size', type=int, default=288, help='Patch size')
     parser.add_argument('--temp_window', type=int, default=12, help='load frames for a single sequence')
-    parser.add_argument('--data_path', '-data', type=str, default='/home/zhan3275/data/syn_video/test', help='path of training imgs')
+    parser.add_argument('--data_path', '-data', type=str, default='/home/zhan3275/data/syn_video/test_small', help='path of training imgs')
     parser.add_argument('--result_path', '-result', type=str, default='/home/zhan3275/data/TMT_results/', help='path of validation imgs')
     parser.add_argument('--path_tilt', '-pt', type=str, default=False, help='Load model from a .pth file')
     parser.add_argument('--model_path', '-mp', type=str, default=False, help='Load model from a .pth file')

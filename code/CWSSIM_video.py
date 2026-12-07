@@ -12,7 +12,7 @@ gaussian_kernel_width = 11
 gaussian_kernel_1d = get_gaussian_kernel(gaussian_kernel_width, gaussian_kernel_sigma)
 
 save_dir = '' # directory that contains restored videos
-gt_dir = '/turb_syn_videos/test/gt/'   # directory that contains GT videos
+gt_dir = '/turb_syn_videos/test_small/gt/'   # directory that contains GT videos
 log_path = 'CWSSIM.txt' 
 
 cw_ssim_list = []

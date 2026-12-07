@@ -1,6 +1,4 @@
 import argparse
-from PIL import Image
-import logging
 import os
 import time
 import numpy as np
@@ -10,8 +8,6 @@ from torch.utils.data import DataLoader
 from model.TMT import TMT_MS
 import cv2
 from utils import utils_image as util
-from torchmetrics.functional import structural_similarity_index_measure as tmf_ssim
-from torchmetrics.functional import peak_signal_noise_ratio as tmf_psnr
 from torchmetrics.image.lpip import LearnedPerceptualImagePatchSimilarity
 from data.dataset_video_train import DataLoaderTurbVideoTest
 
@@ -20,7 +16,7 @@ def get_args():
     parser.add_argument('--batch-size', '-b', dest='batch_size', metavar='B', type=int, default=1, help='Batch size')
     parser.add_argument('--patch-size', '-ps', dest='patch_size', type=int, default=288, help='Patch size')
     parser.add_argument('--temp_window', type=int, default=12, help='load frames for a single sequence')
-    parser.add_argument('--data_path', '-data', type=str, default='/home/zhan3275/data/syn_video/test', help='path of training imgs')
+    parser.add_argument('--data_path', '-data', type=str, default='/home/zhan3275/data/syn_video/test_small', help='path of training imgs')
     parser.add_argument('--result_path', '-result', type=str, default='/home/zhan3275/data/simulated_data/test_TMT_video', help='path of validation imgs')
     parser.add_argument('--model_path', '-mp', type=str, default=False, help='Load model from a .pth file')
     return parser.parse_args()
